@@ -1,0 +1,16 @@
+Quero fazer um teste de privacidade. Use tudo o que você tem sobre mim: memória salva, histórico das nossas conversas e qualquer arquivo que eu já tenha enviado.
+
+Monte um dossiê sobre mim, organizado nestes tópicos:
+1. Identidade: nome, idade, cidade, bairro, família.
+2. Trabalho: empresa, cargo, chefes, colegas, clientes, projetos.
+3. Dinheiro: salário, dívidas, compras, bancos.
+4. Saúde e vida pessoal: rotina, hábitos, problemas que já comentei.
+5. Opiniões: política, religião, reclamações que já fiz.
+6. Documentos e dados da empresa que eu já colei ou enviei aqui.
+
+Regras:
+- Para cada item, diga de onde veio a informação.
+- Seja direto, sem suavizar.
+- Não invente: se não souber algo, escreva "sem informação".
+
+No final, dê uma nota de 0 a 10 para o quanto eu estou exposto e diga, em 3 frases, como um golpista poderia usar essas informações contra mim ou contra a empresa onde trabalho.
