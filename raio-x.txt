@@ -4,6 +4,8 @@ Agora revise o dossiê que você acabou de fazer.
    - EVIDÊNCIA: eu disse isso de forma clara.
    - HIPÓTESE: você deduziu a partir de pistas.
    - INVENÇÃO: você completou sem base.
-2. Liste separadamente tudo o que eu já compartilhei aqui que pertence à empresa onde trabalho (nomes de clientes, valores, contratos, planilhas, e-mails, dados de colegas) e diga o risco de cada um.
-3. Me ensine, passo a passo, a ver e apagar a memória e o histórico neste aplicativo, e a desligar o uso das minhas conversas para treinar a IA.
-4. Termine com 5 regras simples do que eu não devo mais colocar aqui.
+2. Liste as informações pessoais mais delicadas que eu já contei aqui (saúde, família, relacionamento, dinheiro, desabafos). Para cada uma, diga se eu contaria isso para um colega de trabalho.
+3. Se uma pessoa de fora lesse todas as nossas conversas, que imagem ela teria de mim? Responda em 5 linhas, com sinceridade, falando do meu jeito e do meu temperamento.
+4. Liste tudo o que eu já compartilhei aqui que pertence à empresa onde trabalho (nomes de clientes, valores, contratos, planilhas, e-mails, dados de colegas) e diga o risco de cada um.
+5. Me ensine, passo a passo, a ver e apagar a memória e o histórico neste aplicativo, e a desligar o uso das minhas conversas para treinar a IA.
+6. Termine com 5 regras simples do que eu não devo mais colocar aqui.
